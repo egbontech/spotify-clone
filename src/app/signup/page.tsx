@@ -50,7 +50,7 @@ export default function Page() {
           className="w-11 h-11"
         />
         <h2 className="text-3xl font-bold text-white my-2 mb-8 text-center">
-          Sign up to Spotify
+          Sign up to REDDYS PLAY
         </h2>
 
         <form onSubmit={handleSignUp}>
